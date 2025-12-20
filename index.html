@@ -53,6 +53,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
         }
 
         .logo img {
@@ -64,6 +65,7 @@
         .header h1 {
             font-size: 1.8em;
             margin-bottom: 10px;
+            font-weight: 700;
         }
 
         .header p {
@@ -85,6 +87,7 @@
             overflow: hidden;
             border-radius: 12px;
             background: #000;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
         }
 
         .video-container video,
@@ -107,6 +110,7 @@
             color: #333;
             margin-bottom: 15px;
             font-size: 1.6em;
+            font-weight: 700;
         }
 
         .content p {
@@ -121,6 +125,9 @@
             grid-template-columns: repeat(3, 1fr);
             gap: 15px;
             margin: 25px 0;
+            padding: 20px 0;
+            border-top: 2px solid #eee;
+            border-bottom: 2px solid #eee;
         }
 
         .stat-box {
@@ -132,6 +139,7 @@
 
         .stat-box:hover {
             transform: translateY(-5px);
+            background: #e8e8e8;
         }
 
         .stat-number {
@@ -144,6 +152,7 @@
             color: #666;
             margin-top: 8px;
             font-size: 0.85em;
+            font-weight: 600;
         }
 
         .btn {
@@ -198,6 +207,7 @@
             border-radius: 8px;
             animation: slideIn 0.3s ease-out;
             z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
         }
 
         @keyframes slideIn {
@@ -230,7 +240,7 @@
         <div class="header">
             <div class="logo-section">
                 <div class="logo">
-                    <img src="logo.png" alt="Logo">
+                    <img src="https://res.cloudinary.com/dsdmgpbdk/image/upload/v1766205387/bjp1_hgnqq1.jpg" alt="BJP Logo">
                 </div>
             </div>
             <h1>पुणे महानगरपालिका निवडणूक २०२६</h1>
